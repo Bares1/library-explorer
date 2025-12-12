@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.text {
+    padding: 10px 15px;
+    color: #4b5563;
+    font-style: italic;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    border-left: 4px solid #2c3e50;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.tag {
+    font-weight: bold;
+    margin-left: 5px;
+}

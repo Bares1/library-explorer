@@ -1,0 +1,56 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    padding: 16px 24px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+}
+
+.searchSection {
+    flex: 1 1 300px;
+}
+
+.filterSection {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filterSection button {
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    font-size: 0.9rem;
+}
+
+.filterSection button:hover {
+    background-color: #34495e;
+}
+
+.container select,
+.container input[type="text"] {
+    padding: 10px 14px;
+    border: 1px solid #2c3e50;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+.container input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    cursor: text;
+}
