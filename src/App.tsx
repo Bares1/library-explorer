@@ -24,6 +24,7 @@ function App() {
   });
   const [showFavorites, setShowFavorites] = useState<boolean>(false);
 
+
   const toggleFavorite = (id:string) =>{
     setFavorites(prev => {
       let newFavorites;
@@ -81,7 +82,7 @@ function App() {
     return 0;
   })
 
-  const handleReset = () => {
+  const handleReset = () => { 
     setSelectedRating("");
     setSelectedTag("");
   }
@@ -142,15 +143,19 @@ function App() {
           ))
         ) : (
           <div className="no-results">
-              {search ? (
-                  <h3>No books match your search for "{search}". Please try again.</h3>
+            {search ? (
+              <h3>No books match your search for "{search}". Please try again.</h3>
+            ) : (
+              showFavorites ? (
+                favorites.length === 0 ? (
+                  <h3>You haven't added any favorites yet.</h3>
+                ) : (
+                  <h3>No favorite books match the selected filters.</h3>
+                )
               ) : (
-                  favorites ? (
-                      <h3>No books marked as favorite.</h3>
-                  ) : (
-                      <h3>No books match the selected filters.</h3>
-                  )
-              )}
+                <h3>No books match the selected filters.</h3>
+              )
+            )}
           </div>
         )}
       </section>
